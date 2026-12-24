@@ -62,16 +62,8 @@ Les travaux pratiques ont été réalisés dans des **VMware Hands-on Labs**, o�
 
 Si une entreprise devait mettre en oeuvre nos travaux, elle pourrait suivre l'ordre ci-dessous. Les numéros des projets sont ceux des sujets : l'ordre de mise en oeuvre est différent.
 
-```mermaid
-flowchart LR
-    A[1. Socle Cloud privé<br>Projet 1] --> B[2. Réseau<br>Projet 4]
-    B --> C[3. Sécurité et gouvernance<br>Projet 10]
-    C --> D[4. Automatisation des VM<br>Projet 3]
-    D --> E[5. Infrastructure as Code<br>Projet 7]
-    E --> F[6. Catalogue libre-service<br>Projet 2]
-    F --> G[7. Supervision et optimisation<br>Projet 9]
-    G -. amélioration continue .-> A
-```
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/2b3f65aa-76b9-440f-8513-7526104aee02" />
+
 
 | Étape | Projet | Question à laquelle il répond | Pourquoi à ce moment |
 |---|---|---|---|
@@ -169,6 +161,8 @@ flowchart LR
 - Étude des manifestes YAML.
 - Création des blueprints `hol-simple-vm` et `projet3-linux-cloudinit`.
 - Paramétrage CPU, RAM et stockage, puis diagnostic approfondi de cloud-init.
+
+<img width="1022" height="492" alt="image" src="https://github.com/user-attachments/assets/2d799403-62e8-4d3e-ab8f-e06267457d0c" />
 
 **Réussites.** Les déploiements Ubuntu par blueprint et la connexion SSH sont réussis. Les erreurs de Load Balancer et de Storage Class ont été corrigées.
 
