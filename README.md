@@ -117,10 +117,8 @@ Si une entreprise devait mettre en oeuvre nos travaux, elle pourrait suivre l'or
 
 **Limites.** La licence du lab refuse les politiques de sécurité VPC (HTTP 403). La fiche de recette du document reste à compléter.
 
-<p align="center">
-  <img width="700" alt="Architecture réseau du Projet 4" src="<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/9b32d904-7adc-494e-b6f5-8bf45329a799" />
-" />
-</p>
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/9fb3d42e-dfb2-4412-808f-99f0eba83636" />
+
 
 **Document :** [Dossier du Projet 4](Projet-4/Projet-4.md)
 
